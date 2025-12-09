@@ -1,0 +1,234 @@
+default_agent: agentcore_memory_pras
+agents:
+  agentcore_lang_runtime:
+    name: agentcore_lang_runtime
+    entrypoint: C:/Users/Prasana/Learnings/AI/Agentcore/01_agentcore_runtime.py
+    deployment_type: container
+    runtime_type: null
+    platform: linux/arm64
+    container_runtime: none
+    source_path: C:\Users\Prasana\Learnings\AI\Agentcore
+    aws:
+      execution_role: arn:aws:iam::274089075318:role/AmazonBedrockAgentCoreSDKRuntime-eu-west-2-c980c3716d
+      execution_role_auto_create: false
+      account: '274089075318'
+      region: eu-west-2
+      ecr_repository: 274089075318.dkr.ecr.eu-west-2.amazonaws.com/bedrock-agentcore-agentcore_lang_runtime
+      ecr_auto_create: false
+      s3_path: null
+      s3_auto_create: false
+      network_configuration:
+        network_mode: PUBLIC
+        network_mode_config: null
+      protocol_configuration:
+        server_protocol: HTTP
+      observability:
+        enabled: true
+      lifecycle_configuration:
+        idle_runtime_session_timeout: null
+        max_lifetime: null
+    bedrock_agentcore:
+      agent_id: null
+      agent_arn: null
+      agent_session_id: null
+    codebuild:
+      project_name: bedrock-agentcore-agentcore_lang_runtime-builder
+      execution_role: arn:aws:iam::274089075318:role/AmazonBedrockAgentCoreSDKCodeBuild-eu-west-2-c980c3716d
+      source_bucket: bedrock-agentcore-codebuild-sources-274089075318-eu-west-2
+    memory:
+      mode: STM_ONLY
+      memory_id: agentcore_lang_runtime_mem-e3D5dn5UHN
+      memory_arn: arn:aws:bedrock-agentcore:eu-west-2:274089075318:memory/agentcore_lang_runtime_mem-e3D5dn5UHN
+      memory_name: agentcore_lang_runtime_mem
+      event_expiry_days: 30
+      first_invoke_memory_check_done: true
+      was_created_by_toolkit: true
+    identity:
+      credential_providers: []
+      workload: null
+    aws_jwt:
+      enabled: false
+      audiences: []
+      signing_algorithm: ES384
+      issuer_url: null
+      duration_seconds: 300
+    authorizer_configuration: null
+    request_header_configuration: null
+    oauth_configuration: null
+    api_key_env_var_name: null
+    api_key_credential_provider_name: null
+    is_generated_by_agentcore_create: false
+  agentcore_runtime_new:
+    name: agentcore_runtime_new
+    entrypoint: C:/Users/Prasana/Learnings/AI/Agentcore/01_agentcore_runtime.py
+    deployment_type: container
+    runtime_type: null
+    platform: linux/arm64
+    container_runtime: none
+    source_path: C:\Users\Prasana\Learnings\AI\Agentcore
+    aws:
+      execution_role: arn:aws:iam::274089075318:role/AmazonBedrockAgentCoreSDKRuntime-eu-west-2-39d6abe8e4
+      execution_role_auto_create: false
+      account: '274089075318'
+      region: eu-west-2
+      ecr_repository: 274089075318.dkr.ecr.eu-west-2.amazonaws.com/bedrock-agentcore-agentcore_runtime_new
+      ecr_auto_create: false
+      s3_path: null
+      s3_auto_create: false
+      network_configuration:
+        network_mode: PUBLIC
+        network_mode_config: null
+      protocol_configuration:
+        server_protocol: HTTP
+      observability:
+        enabled: true
+      lifecycle_configuration:
+        idle_runtime_session_timeout: null
+        max_lifetime: null
+    bedrock_agentcore:
+      agent_id: null
+      agent_arn: null
+      agent_session_id: null
+    codebuild:
+      project_name: bedrock-agentcore-agentcore_runtime_new-builder
+      execution_role: arn:aws:iam::274089075318:role/AmazonBedrockAgentCoreSDKCodeBuild-eu-west-2-39d6abe8e4
+      source_bucket: bedrock-agentcore-codebuild-sources-274089075318-eu-west-2
+    memory:
+      mode: NO_MEMORY
+      memory_id: null
+      memory_arn: null
+      memory_name: null
+      event_expiry_days: 30
+      first_invoke_memory_check_done: false
+      was_created_by_toolkit: false
+    identity:
+      credential_providers: []
+      workload: null
+    aws_jwt:
+      enabled: false
+      audiences: []
+      signing_algorithm: ES384
+      issuer_url: null
+      duration_seconds: 300
+    authorizer_configuration: null
+    request_header_configuration: null
+    oauth_configuration: null
+    api_key_env_var_name: null
+    api_key_credential_provider_name: null
+    is_generated_by_agentcore_create: false
+  agentcore_runtime_pras:
+    name: agentcore_runtime_pras
+    entrypoint: C:/Users/Prasana/Learnings/AI/Agentcore/01_agentcore_runtime.py
+    deployment_type: container
+    runtime_type: null
+    platform: linux/arm64
+    container_runtime: none
+    source_path: C:\Users\Prasana\Learnings\AI\Agentcore
+    aws:
+      execution_role: arn:aws:iam::274089075318:role/AmazonBedrockAgentCoreSDKRuntime-us-east-1-caa551a73d
+      execution_role_auto_create: false
+      account: '274089075318'
+      region: us-east-1
+      ecr_repository: 274089075318.dkr.ecr.us-east-1.amazonaws.com/bedrock-agentcore-agentcore_runtime_pras
+      ecr_auto_create: false
+      s3_path: null
+      s3_auto_create: false
+      network_configuration:
+        network_mode: PUBLIC
+        network_mode_config: null
+      protocol_configuration:
+        server_protocol: HTTP
+      observability:
+        enabled: true
+      lifecycle_configuration:
+        idle_runtime_session_timeout: null
+        max_lifetime: null
+    bedrock_agentcore:
+      agent_id: agentcore_runtime_pras-RBY5OeHc3G
+      agent_arn: arn:aws:bedrock-agentcore:us-east-1:274089075318:runtime/agentcore_runtime_pras-RBY5OeHc3G
+      agent_session_id: 0d558026-b279-405d-bc5f-4cdc07502d55
+    codebuild:
+      project_name: bedrock-agentcore-agentcore_runtime_pras-builder
+      execution_role: arn:aws:iam::274089075318:role/AmazonBedrockAgentCoreSDKCodeBuild-us-east-1-caa551a73d
+      source_bucket: bedrock-agentcore-codebuild-sources-274089075318-us-east-1
+    memory:
+      mode: NO_MEMORY
+      memory_id: null
+      memory_arn: null
+      memory_name: null
+      event_expiry_days: 30
+      first_invoke_memory_check_done: false
+      was_created_by_toolkit: false
+    identity:
+      credential_providers: []
+      workload: null
+    aws_jwt:
+      enabled: false
+      audiences: []
+      signing_algorithm: ES384
+      issuer_url: null
+      duration_seconds: 300
+    authorizer_configuration: null
+    request_header_configuration: null
+    oauth_configuration: null
+    api_key_env_var_name: null
+    api_key_credential_provider_name: null
+    is_generated_by_agentcore_create: false
+  agentcore_memory_pras:
+    name: agentcore_memory_pras
+    entrypoint: C:/Users/Prasana/Learnings/AI/Agentcore/02_agentcore_memory.py
+    deployment_type: container
+    runtime_type: null
+    platform: linux/arm64
+    container_runtime: none
+    source_path: C:\Users\Prasana\Learnings\AI\Agentcore
+    aws:
+      execution_role: arn:aws:iam::274089075318:role/AmazonBedrockAgentCoreSDKRuntime-us-east-1-737f97670e
+      execution_role_auto_create: false
+      account: '274089075318'
+      region: us-east-1
+      ecr_repository: 274089075318.dkr.ecr.us-east-1.amazonaws.com/bedrock-agentcore-agentcore_memory_pras
+      ecr_auto_create: false
+      s3_path: null
+      s3_auto_create: false
+      network_configuration:
+        network_mode: PUBLIC
+        network_mode_config: null
+      protocol_configuration:
+        server_protocol: HTTP
+      observability:
+        enabled: true
+      lifecycle_configuration:
+        idle_runtime_session_timeout: null
+        max_lifetime: null
+    bedrock_agentcore:
+      agent_id: agentcore_memory_pras-SgQnpc6NQV
+      agent_arn: arn:aws:bedrock-agentcore:us-east-1:274089075318:runtime/agentcore_memory_pras-SgQnpc6NQV
+      agent_session_id: cbdd1a51-46a4-4d96-be00-a659874d4a54
+    codebuild:
+      project_name: bedrock-agentcore-agentcore_memory_pras-builder
+      execution_role: arn:aws:iam::274089075318:role/AmazonBedrockAgentCoreSDKCodeBuild-us-east-1-737f97670e
+      source_bucket: bedrock-agentcore-codebuild-sources-274089075318-us-east-1
+    memory:
+      mode: STM_AND_LTM
+      memory_id: memory_agentcore_CS-dyrMOD47Gj
+      memory_arn: null
+      memory_name: agentcore_memory_pras_memory
+      event_expiry_days: 30
+      first_invoke_memory_check_done: false
+      was_created_by_toolkit: false
+    identity:
+      credential_providers: []
+      workload: null
+    aws_jwt:
+      enabled: false
+      audiences: []
+      signing_algorithm: ES384
+      issuer_url: null
+      duration_seconds: 300
+    authorizer_configuration: null
+    request_header_configuration: null
+    oauth_configuration: null
+    api_key_env_var_name: null
+    api_key_credential_provider_name: null
+    is_generated_by_agentcore_create: false
